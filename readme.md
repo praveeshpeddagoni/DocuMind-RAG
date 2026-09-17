@@ -147,8 +147,8 @@ RAG quality was evaluated with RAGAS over three evaluation runs, using the repor
 
 | Metric | Average |
 |---|---:|
-| Faithfulness | 91.8% |
-| Answer Relevance | 89.8% |
+| Faithfulness | 85.9% |
+| Answer Relevance | 83.6% |
 
 These evaluation results are external to the current GitHub codebase and are reported here based on the project's evaluation runs.
 
